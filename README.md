@@ -1,4 +1,3 @@
-successfully downloaded text file (SHA: 6b39637e45e61ac06afaa6a8a25c073e614cc5a3)
 <!--
   ==========================================
   PAVAN KUMAR GP — DEVELOPER PORTFOLIO
@@ -190,10 +189,12 @@ Verified external contributions to established projects. Statuses reflect curren
 
 | Project | PR | Status | Description |
 |---------|-----|--------|-------------|
+| **Apache Airflow** | [#77340](https://github.com/apache/airflow/pull/77340) | ✅ **Merged** | Document how to send OpenTelemetry metrics to a custom endpoint |
+| **Kubernetes** (Node Feature Discovery) | [#2680](https://github.com/kubernetes-sigs/node-feature-discovery/pull/2680) | ✅ **Merged** | Fix cloudbuild builder image tag on `release-0.19` |
 | **Kestra** (Go SDK) | [#477](https://github.com/kestra-io/client-sdk/pull/477) | ✅ **Merged** | Fix `QueryFilter` JSON field serialization — preserve camelCase wire names |
+| **TODO Group / OSPology** | [#852](https://github.com/todogroup/ospology/pull/852) | ✅ **Merged** | Expand the Open Source in Purchasing chapter |
+| **TODO Group / OSPology** | [#864](https://github.com/todogroup/ospology/pull/864) | ⏳ **Open** | Expand CRA and legislative risks sections (in review) |
 | **Supabase** | [#53678](https://github.com/supabase/supabase/pull/53678) | ⏳ **Open** | Documentation corrections for OAuth and Vector examples |
-| **Qiskit** | [#17624](https://github.com/Qiskit/qiskit/pull/17624) | ⏳ **Open** | Scheduling method entry-point contribution |
-| **TODO Group / OSPology** | [#864](https://github.com/todogroup/ospology/pull/864) | ✅ **Merged** | Documentation covering CRA and legislative risks |
 
 > **Note:** Pull request statuses can change. Links point to the live PRs for current state.
 
