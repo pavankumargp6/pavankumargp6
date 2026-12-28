@@ -9,13 +9,16 @@ I build and test reliable systems, study how infrastructure works below the appl
 
 ## Open-source contributions
 
-Selected upstream pull requests, with independently checkable links (status checked 2026-12-25).
+Selected upstream contributions: **5 merged PRs in Kubernetes SIG Node / Node Feature Discovery (NFD)**, plus contributions to Kestra, Apache Airflow and TODO Group. Status checked 2026-12-28.
 
 ### Merged
 
 | Project | Contribution | Evidence |
 | --- | --- | --- |
 | Kubernetes SIG Node — Node Feature Discovery | Added CEL admission validation for NFD worker security contexts, including AppArmor and SELinux constraints; all 40 server-side admission test cases passed locally | [#2727](https://github.com/kubernetes-sigs/node-feature-discovery/pull/2727) |
+| Kubernetes SIG Node — Node Feature Discovery | Added Prometheus counters for kernel and local discovery failures without changing worker readiness or partial feature publication; regression and metric exposition tests | [#2730](https://github.com/kubernetes-sigs/node-feature-discovery/pull/2730) |
+| Kubernetes SIG Node — Node Feature Discovery | Added a reproducible generated Image Compatibility API reference for OCI metadata, with field descriptions and links to the NFD API reference | [#2731](https://github.com/kubernetes-sigs/node-feature-discovery/pull/2731) |
+| Kubernetes SIG Node — Node Feature Discovery | Generated the NFD Operator API reference, corrected field descriptions and synchronized CRD copies; operator regression tests passed | [#2747](https://github.com/kubernetes-sigs/node-feature-discovery/pull/2747) |
 | Kubernetes SIG Node — Node Feature Discovery | Restored the release-0.19 Cloud Build builder image reference affecting NFD CI | [#2680](https://github.com/kubernetes-sigs/node-feature-discovery/pull/2680) |
 | Kestra Go SDK | Fixed QueryFilter wire-name serialization while preserving legacy compatibility; added regression tests | [#477](https://github.com/kestra-io/client-sdk/pull/477) |
 | Apache Airflow | Documented custom OpenTelemetry metrics endpoints after verifying SDK behavior | [#77340](https://github.com/apache/airflow/pull/77340) |
@@ -23,8 +26,8 @@ Selected upstream pull requests, with independently checkable links (status chec
 
 ### Open / draft
 
-- [NFD #2730](https://github.com/kubernetes-sigs/node-feature-discovery/pull/2730) — Prometheus discovery failure counters for kernel and local sources; preserves partial feature publication and worker readiness (open, awaiting review).
-- [NFD #2731](https://github.com/kubernetes-sigs/node-feature-discovery/pull/2731) — generated Image Compatibility API reference, reproducible documentation generation and OCI metadata field descriptions (open, awaiting review).
+- [NFD #2750](https://github.com/kubernetes-sigs/node-feature-discovery/pull/2750) — Grafana panel for discovery failure metrics. Validated locally with Docker, a real NFD worker, Prometheus and Grafana: all three counters increased under controlled failures and stabilized after recovery while the worker remained healthy (open, awaiting review).
+- [NFD #2751](https://github.com/kubernetes-sigs/node-feature-discovery/pull/2751) — discovery failure test portability and metrics documentation alignment; regression tests passed on WSL2 (open, awaiting review; macOS skip behavior not directly tested).
 - [Supabase #53678](https://github.com/supabase/supabase/pull/53678) — Python OAuth and Vector API documentation corrections.
 - [OSPology #864](https://github.com/todogroup/ospology/pull/864) — draft guidance on legislative and CRA risks.
 
@@ -75,6 +78,6 @@ Go and PostgreSQL dashboard for PayPal Sandbox captures and signed webhooks, ide
 
 ## Currently learning and contributing
 
-Kubernetes SIG Node / NFD: upstream Go contributions in API admission validation, discovery observability, and generated API documentation. I am also investigating topology-aware scheduling, DeviceShare performance benchmarking, and GPU simulation in the Koordinator, Volcano, and NVIDIA Mokka ecosystems. My goal is to develop deeper systems engineering expertise through reproducible bug reports, focused implementation, regression tests, and upstream review.
+Kubernetes SIG Node / NFD: upstream contributions in API admission validation, Go discovery instrumentation, generated API documentation, CI and observability. I am working on tested follow-ups and engaging with the community. I am also investigating topology-aware scheduling, DeviceShare performance benchmarking, and GPU simulation in the Koordinator, Volcano, and NVIDIA Mokka ecosystems. My goal is to develop deeper systems engineering expertise through reproducible bug reports, focused implementation, regression tests, and upstream review.
 
 [GitHub activity](https://github.com/pavankumargp6?tab=overview) · [Upstream PR search](https://github.com/search?q=author%3Apavankumargp6+is%3Apr+-user%3Apavankumargp6&type=pullrequests)
